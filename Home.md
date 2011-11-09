@@ -1,4 +1,4 @@
 # Welcome to the OWL-PHP wiki!
 
-* [About](About)
-* [Documentation](Documentation)
+* [About](https://github.com/oveas/owl-php/wiki/About)
+* [Documentation](https://github.com/oveas/owl-php/wiki/Documentation)
