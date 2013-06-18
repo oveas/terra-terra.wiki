@@ -1,6 +1,5 @@
-
 ## What is it?
-OWL-PHP is a library for web based application development. It works together with the (planned) [OWL-JS](https://github.com/oveas/owl-js) to provide the basis of what Web2.2 might look like ;)
+OWL-PHP is a library for web based application development. It works together with [OWL-JS](https://github.com/oveas/owl-js) to provide the basis of what Web2.2 might look like ;)
 
 There's currently one application available written with OWL-PHP; [OTK](https://github.com/oveas/otk), an application for automated testing.
 
