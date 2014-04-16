@@ -1,7 +1,7 @@
 ## What is it?
-Terra-Terra is a library for web based application development. It works together with [OWL-JS](https://github.com/oveas/owl-js) to provide the basis of what Web2.2 might look like ;)
+Terra-Terra is a library for web based application development. It provides the basis of what Web2.2 might look like ;)
 
-There's currently one application available written with OWL-PHP; [OTK](https://github.com/oveas/otk), an application for automated testing.
+There's currently one application available written with Terra-Terra; [TTK](https://github.com/oveas/tt-testkit), an application for automated testing.
 
 ## Why a new library?
 Wow... gee a library for PHP... brilliant idea! But.... haven't we seen something similar already?
@@ -9,8 +9,8 @@ Wow... gee a library for PHP... brilliant idea! But.... haven't we seen somethin
 In fact, Terra-Terra isn' t new at all. It is based on a project called [Terra-Terra](http://terra-terra.org), something I started back in 2001 (in the pre-AJAX days), and that was based on several projects I wrote in the late 90's.
 So when AJAX became popular in 2005, I abandoned Terra-Terra but still used parts for several (commercial) projects I did. This slowly grew to what became OWL-PHP.
 
-In 2014 I decided to rename the project back to Terra-Terra.
+In 2014 I decided to rename the project back to Terra-Terra. OWL-JS, which was a seperate project for JavaScript, is now integrated in Terra-Terra.
 
 ## Wanna help?
 You're very welcome! This is my first project in GitHub, so I'm trying to familiar with it, all help is appreciated.
-Especially for OWL-JS. This is in a seperate repo and there's a lot to do!
+Especially for JavaScript and CSS. This is in a seperate repo and there's a lot to do!
