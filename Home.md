@@ -1,4 +1,4 @@
-# Welcome to the OWL-PHP wiki!
-
-* [About](https://github.com/oveas/owl-php/wiki/About)
-* [Documentation](https://github.com/oveas/owl-php/wiki/Documentation)
+# Welcome to the Terra-Terra wiki!
+(until recently known as OWL-PHP)
+* [About](https://github.com/oveas/terra-terra/wiki/About)
+* [Documentation](https://github.com/oveas/terra-terra/wiki/Documentation)
