@@ -11,6 +11,8 @@ So when AJAX became popular in 2005, I abandoned Terra-Terra but still used part
 
 In 2014 I decided to rename the project back to Terra-Terra. OWL-JS, which was a seperate project for JavaScript, is now integrated in Terra-Terra.
 
+Soon after that I stopped working on it due to lack of time, but in October 2020 I restarted again!
+
 ## Wanna help?
 You're very welcome! This is my first project in GitHub, so I'm trying to familiar with it, all help is appreciated.
 Especially for JavaScript and CSS.
