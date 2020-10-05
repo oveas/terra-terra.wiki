@@ -1,2 +1,2 @@
 ## Code documentation
-OWL is documented with [Doxygen](http://www.stack.nl/~dimitri/doxygen/index.html). The generated code documentation can be found [here](http://owl.oveas.com/docs/owl-php/index.html).
+Terra-Terra is documented with [Doxygen](http://www.stack.nl/~dimitri/doxygen/index.html). The generated code documentation is currently not available but a testenvironment will be available again soon.
